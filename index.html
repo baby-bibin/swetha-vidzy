@@ -1,118 +1,150 @@
 <!doctype html>
-<html lang="en">
+<html lang="ta">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#211a38">
-    <meta name="description" content="Swetha and Vidyakar — getting married on 18 February 2027.">
-    <title>Swetha &amp; Vidyakar — A Little Forever</title>
+    <meta name="theme-color" content="#6e202b">
+    <meta name="description" content="R. V. Swetha and M. Vidyakar's wedding invitation — 18 February 2027, Dindigul.">
+    <title>சுவேதா ♥ வித்யாகர் — திருமண அழைப்பிதழ்</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=3">
     <script src="script.js" defer></script>
-    <script src="scene.js?v=2" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main" data-i18n="skip">உள்ளடக்கத்திற்குச் செல்ல</a>
+    <div class="page-frame" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Swetha and Vidyakar" data-i18n-aria-label="brandAria">
+        <span class="brand-flower" aria-hidden="true">❀</span>
+        <span data-i18n="brand">திருமண அழைப்பிதழ்</span>
+      </a>
+      <nav class="site-nav" aria-label="முக்கிய வழிசெலுத்தல்" data-i18n-aria-label="navAria">
+        <a href="#celebration" data-i18n="navDetails">விவரங்கள்</a>
+        <a href="#venue" data-i18n="navVenue">இடம்</a>
+        <a href="#artwork" data-i18n="navArtwork">அலங்காரங்கள்</a>
+      </nav>
+      <button class="language-switch" type="button" aria-label="Switch to English" aria-pressed="true">
+        <span class="language-tamil">தமிழ்</span>
+        <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+        <span class="language-english">EN</span>
+      </button>
+    </header>
+
     <main id="main">
-      <div class="poster-world">
-        <img class="poster-backdrop" src="assets/swetha-vidyakar.jpeg" alt="" fetchpriority="high">
-        <canvas class="love-scene" aria-hidden="true"></canvas>
-      </div>
-      <section class="poster" id="home" aria-labelledby="poster-title">
-        <header class="poster-header">
-          <a class="monogram" href="#home" aria-label="Swetha and Vidyakar">S<span>&amp;</span>V</a>
-          <span class="header-note">AN INVITATION TO CELEBRATE</span>
-          <span class="edition">THE LOVE EDITION <i>✳</i></span>
-        </header>
-        <div class="poster-layout">
-          <div class="poster-copy">
-            <p class="eyebrow"><span class="eyebrow-star">✳</span> A very happy announcement</p>
-            <h1 id="poster-title"><span>Swetha</span><i>&amp;</i><span>Vidyakar</span></h1>
-            <p class="poster-subtitle">are making it <em>forever.</em></p>
-            <div class="poster-date"><span>KEEP THIS DAY</span><time datetime="2027-02-18">18 February 2027</time></div>
-          </div>
-          <div class="scene-callout">
-            <span>18 <i>·</i> FEB <i>·</i> 2027</span>
-            <p>A little forever<br>starts here.</p>
-            <a href="#our-moment">Scroll to discover <i aria-hidden="true">↓</i></a>
-          </div>
-        </div>
-        <span class="poster-side-note">A LITTLE FOREVER · 2027</span>
+      <section class="invitation-hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-ornament hero-ornament-top" aria-hidden="true">❧　✦　❧</div>
+        <p class="invocation" data-i18n="invocation">அருள்மிகு ஸ்ரீ நவநீத கிருஷ்ணர் துணை　·　அருள்மிகு முத்து நாயகி துணை</p>
+        <p class="hero-kicker"><span aria-hidden="true">✦</span> <span data-i18n="kicker">நல்வரவு நல்கும் திருமண அழைப்பிதழ்</span> <span aria-hidden="true">✦</span></p>
+        <h1 id="hero-title"><span data-i18n="brideName">சுவேதா</span><span class="ampersand" aria-hidden="true">♥</span><span data-i18n="groomName">வித்யாகர்</span></h1>
+        <p class="name-details"><span data-i18n="brideInitials">R. V.</span> <span data-i18n="brideNameShort">சுவேதா</span><span class="name-divider">✦</span><span data-i18n="groomInitials">M.</span> <span data-i18n="groomNameShort">வித்யாகர்</span></p>
+        <div class="hero-rule" aria-hidden="true"><span>❀</span></div>
+        <p class="hero-message" data-i18n="heroMessage">இரு மனங்கள் இணையும் இனிய நாளில்<br>தங்களையும் அன்புடன் அழைக்கிறோம்.</p>
+        <a class="hero-date" href="#celebration">
+          <span class="date-day">18</span>
+          <span class="date-month"><span data-i18n="month">பிப்ரவரி</span><small data-i18n="tamilDate">மாசி 6 · 2027</small></span>
+          <span class="date-weekday" data-i18n="weekday">வியாழக்கிழமை</span>
+        </a>
+        <p class="hero-hint"><span data-i18n="heroHint">அன்புடன் கீழே காண்க</span><span aria-hidden="true">↓</span></p>
+        <div class="hero-ornament hero-ornament-bottom" aria-hidden="true">❧　❀　❧</div>
       </section>
 
-      <section class="moment" id="our-moment">
-        <div class="moment-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-star">✳</span> Two people, one very good plan</p>
-          <h2>Our next chapter<br>starts <em>with you.</em></h2>
-          <p>We can’t wait to celebrate the beginning of our forever with our favourite people.</p>
+      <section class="welcome section-wrap" id="celebration">
+        <div class="section-heading">
+          <span class="section-mark" aria-hidden="true">❀</span>
+          <p class="eyebrow" data-i18n="welcomeEyebrow">இரு குடும்பங்களின் மகிழ்ச்சி</p>
+          <h2 data-i18n="welcomeTitle">உங்கள் வருகை<br>எங்கள் <em>மகிழ்ச்சி.</em></h2>
+          <p class="section-intro" data-i18n="welcomeCopy">பெரியோர்களின் ஆசியுடன், எங்கள் இல்ல விழாவில் கலந்து கொண்டு மணமக்களை வாழ்த்த அன்புடன் அழைக்கிறோம்.</p>
         </div>
-        <div class="portrait-pile">
-          <figure class="portrait portrait-one reveal">
-            <img src="assets/swetha-vidyakar.jpeg" alt="Swetha and Vidyakar together at sunset" loading="lazy">
-            <figcaption>THE BRIDE <span>♡</span></figcaption>
-          </figure>
-          <figure class="portrait portrait-two reveal">
-            <img src="assets/swetha-vidyakar.jpeg" alt="Swetha and Vidyakar together at sunset" loading="lazy">
-            <figcaption>THE GROOM <span>♡</span></figcaption>
-          </figure>
-          <svg class="bloom bloom-moment" viewBox="0 0 180 180" aria-hidden="true">
-            <g class="bloom-turn">
-              <ellipse cx="90" cy="38" rx="15" ry="34"></ellipse>
-              <ellipse cx="90" cy="38" rx="15" ry="34" transform="rotate(60 90 90)"></ellipse>
-              <ellipse cx="90" cy="38" rx="15" ry="34" transform="rotate(120 90 90)"></ellipse>
-              <ellipse cx="90" cy="38" rx="15" ry="34" transform="rotate(180 90 90)"></ellipse>
-              <ellipse cx="90" cy="38" rx="15" ry="34" transform="rotate(240 90 90)"></ellipse>
-              <ellipse cx="90" cy="38" rx="15" ry="34" transform="rotate(300 90 90)"></ellipse>
-            </g>
-            <circle cx="90" cy="90" r="12"></circle>
-          </svg>
-          <span class="pile-note">just add love <i>↗</i></span>
-        </div>
-        <a class="moment-next" href="#the-day" aria-label="Continue to the wedding date"><span></span></a>
+        <figure class="couple-photo">
+          <img src="assets/couple-sunset.jpeg" alt="சுவேதா மற்றும் வித்யாகர் சூரிய அஸ்தமனத்தில்" data-i18n-alt="coupleAlt">
+          <figcaption data-i18n="photoCaption">சுவேதா &amp; வித்யாகர் · ஒரு புதிய தொடக்கம்</figcaption>
+        </figure>
       </section>
 
-      <section class="date-scene" id="the-day">
-        <div class="date-sun" aria-hidden="true"></div>
-        <div class="date-copy reveal">
-          <p class="eyebrow">The countdown is on</p>
-          <h2>Meet us<br><em>under the same sky.</em></h2>
-          <p class="full-date"><time datetime="2027-02-18">18 February 2027</time></p>
-          <div class="countdown" role="timer" aria-label="Countdown to 18 February 2027" aria-live="off">
-            <div><span data-count="days">--</span><small>Days</small></div>
-            <i aria-hidden="true">:</i>
-            <div><span data-count="hours">--</span><small>Hours</small></div>
-            <i aria-hidden="true">:</i>
-            <div><span data-count="minutes">--</span><small>Minutes</small></div>
-            <i aria-hidden="true">:</i>
-            <div><span data-count="seconds">--</span><small>Seconds</small></div>
+      <section class="events section-wrap" aria-labelledby="events-title">
+        <div class="section-heading centered">
+          <span class="section-mark" aria-hidden="true">✿</span>
+          <p class="eyebrow" data-i18n="eventsEyebrow">நாட்களை குறித்துக் கொள்ளுங்கள்</p>
+          <h2 id="events-title" data-i18n="eventsTitle">கொண்டாட்ட <em>நிகழ்வுகள்</em></h2>
+        </div>
+        <div class="event-grid">
+          <article class="event-card engagement-card">
+            <span class="event-number">01</span>
+            <p class="event-label" data-i18n="engagementLabel">நிச்சயதார்த்தம்</p>
+            <h3 data-i18n="engagementTitle">நிச்சயதார்த்த விழா</h3>
+            <p class="event-date"><span data-i18n="engagementDate">மாசி 5 · 17 பிப்ரவரி 2027 · புதன்கிழமை</span></p>
+            <p class="event-time"><span aria-hidden="true">◷</span> <span data-i18n="engagementTime">மாலை 6:00 – 7:30 மணி</span></p>
+            <span class="card-flower" aria-hidden="true">❀</span>
+          </article>
+          <article class="event-card muhurtham-card">
+            <span class="event-number">02</span>
+            <p class="event-label" data-i18n="muhurthamLabel">சுப முகூர்த்தம்</p>
+            <h3 data-i18n="muhurthamTitle">திருமண வைபவம்</h3>
+            <p class="event-date"><span data-i18n="muhurthamDate">மாசி 6 · 18 பிப்ரவரி 2027 · வியாழக்கிழமை</span></p>
+            <p class="event-time"><span aria-hidden="true">◷</span> <span data-i18n="muhurthamTime">காலை 8:30 – 9:30 மணி</span></p>
+            <p class="event-place" data-i18n="muhurthamPlace">PSNA திருமண மண்டபம் · திண்டுக்கல்</p>
+            <span class="card-flower" aria-hidden="true">❀</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="venue-section" id="venue">
+        <div class="venue-content">
+          <span class="section-mark" aria-hidden="true">⌖</span>
+          <p class="eyebrow" data-i18n="venueEyebrow">நிகழும் இடம்</p>
+          <h2 data-i18n="venueTitle">PSNA திருமண மண்டபம்</h2>
+          <p class="venue-subtitle" data-i18n="venueSubtitle">குளிர்சாதன வசதியுடன் · திண்டுக்கல்</p>
+          <a class="map-link" href="https://maps.google.com/?q=PSNA+Marriage+Hall+Dindigul" target="_blank" rel="noreferrer">
+            <span data-i18n="mapLink">வழித்தடத்தைப் பார்க்க</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="venue-seal" aria-hidden="true"><span>18</span><small>FEB<br>2027</small></div>
+      </section>
+
+      <section class="artwork-section" id="artwork">
+        <div class="section-wrap">
+          <div class="section-heading centered">
+            <span class="section-mark" aria-hidden="true">❀</span>
+            <p class="eyebrow" data-i18n="artworkEyebrow">அழைப்பிதழிலிருந்து சில அழகிய சின்னங்கள்</p>
+            <h2 data-i18n="artworkTitle">பாரம்பரியத்தின் <em>அழகு</em></h2>
+            <p class="section-intro" data-i18n="artworkCopy">அழைப்பிதழில் இடம்பெற்ற ஓவியங்கள், வண்ணங்களுடன் மீண்டும் உயிர்பெறுகின்றன.</p>
           </div>
-          <p class="countdown-message" hidden></p>
-          <p class="venue-note">Time &amp; place <span>·</span> To be announced</p>
+          <div class="artwork-grid">
+            <figure class="artwork-item">
+              <div class="artwork-image"><img src="assets/temple-deities.svg" alt="திருமண அழைப்பிதழில் இடம்பெற்ற தெய்வ உருவங்கள்" data-i18n-alt="deitiesAlt" loading="lazy"></div>
+              <figcaption data-i18n="deitiesCaption">தெய்வ ஆசி</figcaption>
+            </figure>
+            <figure class="artwork-item">
+              <div class="artwork-image"><img src="assets/wedding-couple-illustration.svg" alt="திருமண அழைப்பிதழில் உள்ள மணமக்கள் ஓவியம்" data-i18n-alt="coupleArtAlt" loading="lazy"></div>
+              <figcaption data-i18n="coupleArtCaption">இணையும் இரு உள்ளங்கள்</figcaption>
+            </figure>
+            <figure class="artwork-item">
+              <div class="artwork-image"><img src="assets/wedding-procession.svg" alt="திருமண அழைப்பிதழிலிருந்து வண்ணமயமான பாரம்பரிய ஊர்வலம்" data-i18n-alt="processionAlt" loading="lazy"></div>
+              <figcaption data-i18n="processionCaption">மங்கல ஊர்வலம்</figcaption>
+            </figure>
+          </div>
         </div>
-        <svg class="date-flower" viewBox="0 0 180 180" aria-hidden="true">
-          <g class="bloom-turn">
-            <ellipse cx="90" cy="38" rx="14" ry="36"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(45 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(90 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(135 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(180 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(225 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(270 90 90)"></ellipse>
-            <ellipse cx="90" cy="38" rx="14" ry="36" transform="rotate(315 90 90)"></ellipse>
-          </g>
-          <circle cx="90" cy="90" r="12"></circle>
-        </svg>
-        <span class="date-side-note">18 · 02 · 27</span>
       </section>
 
-      <footer class="ending">
-        <span>Swetha <i>♡</i> Vidyakar</span>
-        <a href="#home">Back to the beginning ↑</a>
-      </footer>
+      <section class="closing-note">
+        <span class="closing-flower" aria-hidden="true">❀</span>
+        <p data-i18n="closing">தங்கள் வருகையே எங்கள் மகிழ்ச்சி.<br>குடும்பத்துடன் வருகை தந்து சிறப்பிக்க வேண்டுகிறோம்.</p>
+        <p class="closing-names"><span data-i18n="brideName">சுவேதா</span> <i>♥</i> <span data-i18n="groomName">வித்யாகர்</span></p>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footer">அன்புடன் · சுவேதா &amp; வித்யாகர் குடும்பத்தினர்</span>
+      <a href="#home" data-i18n="backToTop">மேலே செல்ல ↑</a>
+    </footer>
+    <div class="flower-shower" aria-hidden="true"></div>
+    <audio class="music-audio" src="assets/wedding-music.mp3" preload="none"></audio>
+    <button class="music-toggle" type="button" aria-label="திருமண இசையை இயக்கு" aria-pressed="false">
+      <span class="music-icon" aria-hidden="true">♫</span>
+      <span class="music-label" data-i18n="musicPlay">திருமண இசையை இயக்கு</span>
+    </button>
+    <span class="music-status" role="status" aria-live="polite"></span>
   </body>
 </html>
