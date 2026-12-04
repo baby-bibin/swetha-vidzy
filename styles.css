@@ -90,13 +90,25 @@ button { font: inherit; }
   overflow: hidden;
   pointer-events: none;
 }
-.background-illustration img {
+.background-scene {
+  position: absolute;
+  inset: 0;
+  transform-origin: center;
+  animation: ceremony-background-drift 90s ease-in-out infinite alternate;
+}
+.background-scene > img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
+}
+.background-scene > img:first-child {
   opacity: .055;
-  animation: ceremony-background-drift 90s ease-in-out infinite alternate;
+}
+.background-scene > .person-motion-overlay {
+  opacity: .025;
 }
 .site-header {
   position: sticky;
@@ -372,7 +384,8 @@ main { position: relative; z-index: 1; overflow: hidden; }
 }
 .js-enabled .is-visible { opacity: 1; transform: translateY(0); }
 @media (max-width: 760px) {
-  .background-illustration img { opacity: .035; }
+  .background-scene > img:first-child { opacity: .035; }
+  .background-scene > .person-motion-overlay { opacity: .017; }
   .site-header { min-height: 65px; flex-wrap: wrap; gap: 8px 12px; padding: 9px 22px 10px; }
   .brand { gap: 6px; font-size: 11px; }
   .brand-flower { font-size: 18px; }
@@ -433,7 +446,8 @@ main { position: relative; z-index: 1; overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
-  .background-illustration img { animation: none; }
+  .background-scene { animation: none; }
+  .background-scene > .person-motion-overlay { display: none; }
   .flower-shower { display: none; }
   .js-enabled .section-heading, .js-enabled .event-card, .js-enabled .couple-photo, .js-enabled .venue-content, .js-enabled .artwork-item { opacity: 1; transform: none; }
 }

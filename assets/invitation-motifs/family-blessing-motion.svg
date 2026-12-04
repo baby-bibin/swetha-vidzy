@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 796" preserveAspectRatio="xMidYMid slice">
+  <style>
+    .person {
+      transform-box: view-box;
+      animation: gentle-sway 27s ease-in-out infinite alternate;
+    }
+    .p01 { transform-origin: 130px 116px; animation-duration: 28s; animation-delay: -9s; }
+    .p02 { transform-origin: 222px 121px; animation-duration: 31s; animation-delay: -4s; }
+    .p03 { transform-origin: 293px 138px; animation-duration: 26s; animation-delay: -15s; }
+    .p04 { transform-origin: 352px 73px; animation-duration: 35s; animation-delay: -7s; }
+    .p05 { transform-origin: 430px 92px; animation-duration: 29s; animation-delay: -19s; }
+    .p06 { transform-origin: 400px 150px; animation-duration: 33s; animation-delay: -11s; }
+    .p07 { transform-origin: 574px 116px; animation-duration: 25s; animation-delay: -6s; }
+    .p08 { transform-origin: 649px 134px; animation-duration: 32s; animation-delay: -22s; }
+    .p09 { transform-origin: 700px 155px; animation-duration: 28s; animation-delay: -13s; }
+    .p10 { transform-origin: 763px 143px; animation-duration: 36s; animation-delay: -3s; }
+    .p11 { transform-origin: 831px 83px; animation-duration: 30s; animation-delay: -17s; }
+    .p12 { transform-origin: 873px 236px; animation-duration: 34s; animation-delay: -8s; }
+    .p13 { transform-origin: 216px 278px; animation-duration: 26s; animation-delay: -20s; }
+    .p14 { transform-origin: 292px 319px; animation-duration: 32s; animation-delay: -12s; }
+    .p15 { transform-origin: 515px 144px; animation-duration: 37s; animation-delay: -5s; }
+    .p16 { transform-origin: 613px 167px; animation-duration: 29s; animation-delay: -24s; }
+    .p17 { transform-origin: 567px 298px; animation-duration: 35s; animation-delay: -14s; }
+    .p18 { transform-origin: 675px 328px; animation-duration: 31s; animation-delay: -10s; }
+    .p19 { transform-origin: 822px 296px; animation-duration: 27s; animation-delay: -21s; }
+    .p20 { transform-origin: 901px 344px; animation-duration: 33s; animation-delay: -2s; }
+    .p21 { transform-origin: 630px 525px; animation-duration: 38s; animation-delay: -16s; }
+    .p22 { transform-origin: 838px 434px; animation-duration: 30s; animation-delay: -26s; }
+    @keyframes gentle-sway {
+      from { transform: translate(-1px, .5px) rotate(-.35deg); }
+      to { transform: translate(1px, -.5px) rotate(.35deg); }
+    }
+  </style>
+  <defs>
+    <image id="illustration" href="family-blessing-background.png" width="1010" height="796"/>
+    <clipPath id="face01"><ellipse cx="130" cy="116" rx="43" ry="55"/></clipPath>
+    <clipPath id="face02"><ellipse cx="222" cy="121" rx="39" ry="47"/></clipPath>
+    <clipPath id="face03"><ellipse cx="293" cy="138" rx="38" ry="45"/></clipPath>
+    <clipPath id="face04"><ellipse cx="352" cy="73" rx="33" ry="40"/></clipPath>
+    <clipPath id="face05"><ellipse cx="430" cy="92" rx="38" ry="44"/></clipPath>
+    <clipPath id="face06"><ellipse cx="400" cy="150" rx="36" ry="43"/></clipPath>
+    <clipPath id="face07"><ellipse cx="574" cy="116" rx="33" ry="40"/></clipPath>
+    <clipPath id="face08"><ellipse cx="649" cy="134" rx="31" ry="38"/></clipPath>
+    <clipPath id="face09"><ellipse cx="700" cy="155" rx="34" ry="43"/></clipPath>
+    <clipPath id="face10"><ellipse cx="763" cy="143" rx="42" ry="48"/></clipPath>
+    <clipPath id="face11"><ellipse cx="831" cy="83" rx="37" ry="52"/></clipPath>
+    <clipPath id="face12"><ellipse cx="873" cy="236" rx="42" ry="50"/></clipPath>
+    <clipPath id="face13"><ellipse cx="216" cy="278" rx="45" ry="52"/></clipPath>
+    <clipPath id="face14"><ellipse cx="292" cy="319" rx="49" ry="58"/></clipPath>
+    <clipPath id="face15"><ellipse cx="515" cy="144" rx="49" ry="58"/></clipPath>
+    <clipPath id="face16"><ellipse cx="613" cy="167" rx="42" ry="49"/></clipPath>
+    <clipPath id="face17"><ellipse cx="567" cy="298" rx="41" ry="50"/></clipPath>
+    <clipPath id="face18"><ellipse cx="675" cy="328" rx="56" ry="66"/></clipPath>
+    <clipPath id="face19"><ellipse cx="822" cy="296" rx="54" ry="63"/></clipPath>
+    <clipPath id="face20"><ellipse cx="901" cy="344" rx="45" ry="54"/></clipPath>
+    <clipPath id="face21"><ellipse cx="630" cy="525" rx="72" ry="78"/></clipPath>
+    <clipPath id="face22"><ellipse cx="838" cy="434" rx="60" ry="70"/></clipPath>
+  </defs>
+  <g class="person p01" clip-path="url(#face01)"><use href="#illustration"/></g>
+  <g class="person p02" clip-path="url(#face02)"><use href="#illustration"/></g>
+  <g class="person p03" clip-path="url(#face03)"><use href="#illustration"/></g>
+  <g class="person p04" clip-path="url(#face04)"><use href="#illustration"/></g>
+  <g class="person p05" clip-path="url(#face05)"><use href="#illustration"/></g>
+  <g class="person p06" clip-path="url(#face06)"><use href="#illustration"/></g>
+  <g class="person p07" clip-path="url(#face07)"><use href="#illustration"/></g>
+  <g class="person p08" clip-path="url(#face08)"><use href="#illustration"/></g>
+  <g class="person p09" clip-path="url(#face09)"><use href="#illustration"/></g>
+  <g class="person p10" clip-path="url(#face10)"><use href="#illustration"/></g>
+  <g class="person p11" clip-path="url(#face11)"><use href="#illustration"/></g>
+  <g class="person p12" clip-path="url(#face12)"><use href="#illustration"/></g>
+  <g class="person p13" clip-path="url(#face13)"><use href="#illustration"/></g>
+  <g class="person p14" clip-path="url(#face14)"><use href="#illustration"/></g>
+  <g class="person p15" clip-path="url(#face15)"><use href="#illustration"/></g>
+  <g class="person p16" clip-path="url(#face16)"><use href="#illustration"/></g>
+  <g class="person p17" clip-path="url(#face17)"><use href="#illustration"/></g>
+  <g class="person p18" clip-path="url(#face18)"><use href="#illustration"/></g>
+  <g class="person p19" clip-path="url(#face19)"><use href="#illustration"/></g>
+  <g class="person p20" clip-path="url(#face20)"><use href="#illustration"/></g>
+  <g class="person p21" clip-path="url(#face21)"><use href="#illustration"/></g>
+  <g class="person p22" clip-path="url(#face22)"><use href="#illustration"/></g>
+</svg>
